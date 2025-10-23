@@ -1,7 +1,9 @@
 {
     "/js/app.js": "/js/app.js?id=9df2f405280eddac0993ba018afbc4ee",
-    "/js/main.js": "/js/main.js?id=0a80cbad2c8dfda0c3aafc7ccb172eda",
+    "/js/main.js": "/js/main.js?id=3fe99eebb4f1fadff0d3751b4e201745",
     "/js/chunks/users-profile.3bf7dd634c6285e7.js": "/js/chunks/users-profile.3bf7dd634c6285e7.js?id=55a22f91e6ccf70313f3eeac73e50d19",
     "/js/chunks/users-account-setting.12c00302bf2f1757.js": "/js/chunks/users-account-setting.12c00302bf2f1757.js?id=a6ba07d77c61e7f69db9a8f0a6c5a36a",
+    "/js/chunks/blog-create.53bd3799bda4dcc7.js": "/js/chunks/blog-create.53bd3799bda4dcc7.js?id=92c1b943d11d628843512b0b76b7e80f",
+    "/js/chunks/blog-edit.86442b47aa225323.js": "/js/chunks/blog-edit.86442b47aa225323.js?id=734bbc92e29760e468281861d9adfadd",
     "/css/app.css": "/css/app.css?id=a642cd64b08c39041c7352cedc89b485"
 }

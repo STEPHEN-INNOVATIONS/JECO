@@ -88,6 +88,42 @@
                         </ul>
                     </b-collapse>
                 </li>
+                
+                <li class="menu" v-if="logged_user.type == 'Super Admin'">
+                    <a href="#blog" v-b-toggle class="dropdown-toggle" @click.prevent>
+                        <div class="">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="feather feather-book-open">
+                                <path d="M2 3h20v18H2z"></path>
+                                <path d="M12 3v18"></path>
+                            </svg>
+                            <span>{{ $t('blog') }}</span>
+                        </div>
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="feather feather-chevron-right">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </div>
+                    </a>
+
+                    <b-collapse id="blog" accordion="menu">
+                        <ul class="collapse submenu list-unstyled show">
+                            <li v-if="logged_user.type == 'Super Admin'">
+                                <router-link tag="li" to="/blog/create" @click.native="toggleMobileMenu">
+                                    <a>{{ $t('create') }}</a>
+                                </router-link>
+                            </li>
+
+                            <router-link tag="li" to="/blog/edit" @click.native="toggleMobileMenu">
+                                <a>{{ $t('edit') }}</a>
+                            </router-link>
+                        </ul>
+                    </b-collapse>
+                </li>
+
 
                 <!-- Packages -->           
 <li class="menu" v-if="logged_user.type == 'Super Admin'">

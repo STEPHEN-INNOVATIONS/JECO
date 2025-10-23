@@ -6,62 +6,17 @@
 @section('content')
 <body>
 
-<div class="banner trending overflow-hidden">
-    <div class="banner-main">
-        <div class="row banner-slider">
-
-            @foreach($tours as $details)
-            <div class="col-lg-4 p-0">
-                <div class="trend-item1 box-shadow bg-white text-center">
-                    <div class="trend-image position-relative">
-                        <div style="width: 100%; height: 300px; overflow: hidden; border-radius: 10px;">
-                            <img src="{{ asset($details['image']) }}" alt="image" style="width: 100%; height: 100%; object-fit: cover;">
-                        </div>
-                        
-
-                        <div class="trend-content1 px-4  top-50 bottom-inherit translatey-50">
+    <div class="banner trending overflow-hidden d-flex align-items-start justify-content-center" style="height: 400px; background: url('{{ asset('royalwin/images/banner.jpg') }}') no-repeat center center; background-size: cover; position: relative;">
+        <div class="text-center text-white" style="background: rgba(0,0,0,0.5); padding: 30px 50px; border-radius: 15px; margin-top: 50px;">
+            <h1 class="display-4 fw-bold" style="font-family: 'Georgia', serif; text-shadow: 2px 2px 8px rgba(0,0,0,0.7);">
+                Welcome To J Eco Ceylon
+            </h1>
+            <p class="lead" style="font-family: 'Arial', sans-serif; text-shadow: 1px 1px 5px rgba(0,0,0,0.6);">
+                Explore The Beauty Of Sri Lanka
+            </p>
+        </div>
+    </div>
     
-                            <h2 class="mb-1 white"><a href="/tourpackages" class="white">{{ $details['title'] }}</a></h2>
-                           
-                            <div class="entry-meta text-center">
-                               
-                                <div class="entry-author">
-                                    <i class="icon-calendar white"></i>
-                                    <span class="fw-bold white"> {{ $details['duration'] }} Tours</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="overlay"></div>
-                    </div>
-                </div>
-            </div>
-            @endforeach
-            @foreach($packages as $details)
-    <div class="col-lg-4 p-0">
-        <div class="trend-item1 box-shadow bg-white text-center">
-            <div class="trend-image position-relative">
-                <div style="width: 100%; height: 500px; overflow: hidden; border-radius: 10px;">
-                    <img src="{{ asset('storage/' . $details->image) }}" alt="image" style="width: 100%; height: 100%; object-fit: cover;">
-                </div>                
-                <div class="trend-content1 px-4 top-50 bottom-inherit translatey-50">
-                    <h2 class="mb-1 white"><a href="/tourpackage/{{ $details->id }}" class="white">{{ $details->title }}</a></h2>
-                    <div class="entry-meta text-center">
-                       
-                        <div class="entry-author">
-                            <i class="icon-calendar white"></i>
-                            <span class="fw-bold white"> {{ $details->duration }} Tours</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="overlay"></div>
-            </div>
-        </div>
-    </div>
-@endforeach
-           
-        </div>
-    </div>
-</div>
 <!-- banner ends -->
 
 <!-- form main starts -->

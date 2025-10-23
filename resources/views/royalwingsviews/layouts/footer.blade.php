@@ -26,25 +26,12 @@
                 </div>
                 <div class="col-lg-2 col-md-6 col-sm-12 mb-4">
                     <div class="footer-links">
-                        <h3 class="white">Quick link</h3>
-                        <ul>
-                            <li><a href="/aboutus">About Us</a></li>
-                           <!-- <li><a href="about-us.html">Delivery Information</a></li>-->
-                            <li><a href="/terms">Privacy Policy</a></li>
-                            <li><a href="/terms">Terms &amp; Conditions</a></li>
-                            <li><a href="/contactus">Customer Service</a></li>
-                            <li><a href="/terms">Return Policy</a></li>
-                        </ul>
+                       
                     </div>
                 </div>
                 <div class="col-lg-2 col-md-6 col-sm-12 mb-4">
                     <div class="footer-links">
-                        <h3 class="white">Categories</h3>
-                        <ul>
-                          <li><a href="/tourpackages">Travel</a></li>
-                          <li><a href="/tourpackages">Destinations</a></li>
-                          <li><a href="/aboutus">Business</a></li>
-                        </ul>
+                      
                     </div>
                 </div>
                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
@@ -66,10 +53,9 @@
                     <ul class="">
                         <li class="me-2">We Support:</li>
                         <li class="me-2"><i class="fab fa-cc-mastercard fs-4"></i></li>
-                        <li class="me-2"><i class="fab fa-cc-paypal fs-4"></i></li>
-                        <li class="me-2"><i class="fab fa-cc-stripe fs-4"></i></li>
+                       
                         <li class="me-2"><i class="fab fa-cc-visa fs-4"></i></li>
-                        <li class="me-2"><i class="fab fa-cc-discover fs-4"></i></li>
+                    
                     </ul>
                 </div>
                 <div class="col-lg-4 footer-payment-nav mb-4">

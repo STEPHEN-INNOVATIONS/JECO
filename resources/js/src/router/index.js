@@ -28,6 +28,18 @@ const routes = [
         name: 'view-booking',
         component: () => import(/* webpackChunkName: "users-account-setting" */ '../views/bookings/ViewBooking.vue')
     },
+    // blog
+    {
+        path: '/blog/create',
+        name: 'create-blog',
+        component: () => import(/* webpackChunkName: "blog-create" */ '../views/blogs/CreateBlog.vue')
+    },
+    {
+        path: '/blog/edit',
+        name: 'edit-blog',
+        component: () => import(/* webpackChunkName: "blog-edit" */ '../views/blogs/EditBlog.vue')
+    },
+    
 
     //Organisation Profile
     {

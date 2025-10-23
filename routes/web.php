@@ -9,6 +9,7 @@ use App\Http\Controllers\Admin\AdminController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\Organisation\OrganisationDetailsController;
 use App\Http\Controllers\AboutUsController;
+use App\Http\Controllers\BlogController;
 use App\Http\Controllers\BookingController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\PackageController;
@@ -60,6 +61,14 @@ Route::get('/dashboard', [AppController::class, 'index'])->name('dashboard');
 //All the backend routes will be defined here...
 Route::prefix('/admin')->name('admin.')->group(function () {
 
+    Route::post('/blogs', [BlogController::class, 'store'])->name('admin.blogs.store');
+    Route::get('/blogs/images', [BlogController::class, 'getImages']);
+    Route::post('/blogs/images/delete', [BlogController::class, 'deleteImage'])->name('blogs.image.delete');
+    Route::post('/blogs/images/delete-selected', [BlogController::class, 'deleteSelectedImages'])->name('blogs.images.deleteSelected');
+    Route::post('/blogs/images/replace', [BlogController::class, 'replaceImage'])->name('blogs.image.replace');
+
+
+
     //admin user related routes
     Route::get('/fetch/admin', [AdminController::class, 'index']);
     Route::post('/create/admin', [AdminController::class, 'store']);
@@ -92,7 +101,7 @@ Route::prefix('/admin')->name('admin.')->group(function () {
     Route::put('/packages/{id}', [PackageController::class, 'update']);   // UPDATE package
     Route::delete('/packages/{id}', [PackageController::class, 'destroy']); // DELETE package
 
-
+  
 
 });
     Route::get('/', [HomeController::class, 'index']);
@@ -101,6 +110,14 @@ Route::prefix('/admin')->name('admin.')->group(function () {
     Route::get('/tourpackage/{id}', [PackagedetailsController::class, 'index'])->name('tourpackage');
     Route::get('/contactus', [ContactController::class, 'index']);
     Route::get('/terms', [HomeController::class, 'terms']);
+    Route::get('/blog', [HomeController::class, 'blogview']);
+    Route::get('/culture', [HomeController::class, 'cultureview']);
+    Route::get('/nature', [HomeController::class, 'natureview']);
+    Route::get('/beach', [HomeController::class, 'beachview']);
+    Route::get('/historical', [HomeController::class, 'hostoricalview']);
+    Route::get('/wildlife', [HomeController::class, 'wildlifeview']);
+
+
 
 
     Route::get('/booking', [BookingController::class, 'index']);

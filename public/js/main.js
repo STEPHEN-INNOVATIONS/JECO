@@ -5311,6 +5311,42 @@ __webpack_require__.r(__webpack_exports__);
 //
 //
 //
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
 
 /* harmony default export */ const __WEBPACK_DEFAULT_EXPORT__ = ({
   props: ['main'],
@@ -7155,6 +7191,20 @@ var routes = [
   name: 'view-booking',
   component: function component() {
     return __webpack_require__.e(/*! import() | users-account-setting */ "users-account-setting").then(__webpack_require__.bind(__webpack_require__, /*! ../views/bookings/ViewBooking.vue */ "./resources/js/src/views/bookings/ViewBooking.vue"));
+  }
+},
+// blog
+{
+  path: '/blog/create',
+  name: 'create-blog',
+  component: function component() {
+    return __webpack_require__.e(/*! import() | blog-create */ "blog-create").then(__webpack_require__.bind(__webpack_require__, /*! ../views/blogs/CreateBlog.vue */ "./resources/js/src/views/blogs/CreateBlog.vue"));
+  }
+}, {
+  path: '/blog/edit',
+  name: 'edit-blog',
+  component: function component() {
+    return __webpack_require__.e(/*! import() | blog-edit */ "blog-edit").then(__webpack_require__.bind(__webpack_require__, /*! ../views/blogs/EditBlog.vue */ "./resources/js/src/views/blogs/EditBlog.vue"));
   }
 },
 //Organisation Profile
@@ -96124,7 +96174,7 @@ var staticRenderFns = [
     var _c = _vm._self._c || _h
     return _c("div", { staticClass: "footer-section f-section-1" }, [
       _c("p", {}, [
-        _vm._v("Copyright © 2023 "),
+        _vm._v("Copyright © 2025 "),
         _c("a", { attrs: { target: "_blank", href: "https://arrangic.com" } }, [
           _vm._v("Stephen Innovations (PVT) LTD"),
         ]),
@@ -99153,6 +99203,146 @@ var render = function () {
                                   _vm._v(_vm._s(_vm.$t("View Bookings"))),
                                 ]),
                               ]
+                            ),
+                          ],
+                          1
+                        ),
+                      ]
+                    ),
+                  ],
+                  1
+                )
+              : _vm._e(),
+            _vm._v(" "),
+            _vm.logged_user.type == "Super Admin"
+              ? _c(
+                  "li",
+                  { staticClass: "menu" },
+                  [
+                    _c(
+                      "a",
+                      {
+                        directives: [
+                          { name: "b-toggle", rawName: "v-b-toggle" },
+                        ],
+                        staticClass: "dropdown-toggle",
+                        attrs: { href: "#blog" },
+                        on: {
+                          click: function ($event) {
+                            $event.preventDefault()
+                          },
+                        },
+                      },
+                      [
+                        _c("div", {}, [
+                          _c(
+                            "svg",
+                            {
+                              staticClass: "feather feather-book-open",
+                              attrs: {
+                                xmlns: "http://www.w3.org/2000/svg",
+                                width: "24",
+                                height: "24",
+                                viewBox: "0 0 24 24",
+                                fill: "none",
+                                stroke: "currentColor",
+                                "stroke-width": "2",
+                                "stroke-linecap": "round",
+                                "stroke-linejoin": "round",
+                              },
+                            },
+                            [
+                              _c("path", { attrs: { d: "M2 3h20v18H2z" } }),
+                              _vm._v(" "),
+                              _c("path", { attrs: { d: "M12 3v18" } }),
+                            ]
+                          ),
+                          _vm._v(" "),
+                          _c("span", [_vm._v(_vm._s(_vm.$t("blog")))]),
+                        ]),
+                        _vm._v(" "),
+                        _c("div", [
+                          _c(
+                            "svg",
+                            {
+                              staticClass: "feather feather-chevron-right",
+                              attrs: {
+                                xmlns: "http://www.w3.org/2000/svg",
+                                width: "24",
+                                height: "24",
+                                viewBox: "0 0 24 24",
+                                fill: "none",
+                                stroke: "currentColor",
+                                "stroke-width": "2",
+                                "stroke-linecap": "round",
+                                "stroke-linejoin": "round",
+                              },
+                            },
+                            [
+                              _c("polyline", {
+                                attrs: { points: "9 18 15 12 9 6" },
+                              }),
+                            ]
+                          ),
+                        ]),
+                      ]
+                    ),
+                    _vm._v(" "),
+                    _c(
+                      "b-collapse",
+                      { attrs: { id: "blog", accordion: "menu" } },
+                      [
+                        _c(
+                          "ul",
+                          {
+                            staticClass: "collapse submenu list-unstyled show",
+                          },
+                          [
+                            _vm.logged_user.type == "Super Admin"
+                              ? _c(
+                                  "li",
+                                  [
+                                    _c(
+                                      "router-link",
+                                      {
+                                        attrs: {
+                                          tag: "li",
+                                          to: "/blog/create",
+                                        },
+                                        nativeOn: {
+                                          click: function ($event) {
+                                            return _vm.toggleMobileMenu.apply(
+                                              null,
+                                              arguments
+                                            )
+                                          },
+                                        },
+                                      },
+                                      [
+                                        _c("a", [
+                                          _vm._v(_vm._s(_vm.$t("create"))),
+                                        ]),
+                                      ]
+                                    ),
+                                  ],
+                                  1
+                                )
+                              : _vm._e(),
+                            _vm._v(" "),
+                            _c(
+                              "router-link",
+                              {
+                                attrs: { tag: "li", to: "/blog/edit" },
+                                nativeOn: {
+                                  click: function ($event) {
+                                    return _vm.toggleMobileMenu.apply(
+                                      null,
+                                      arguments
+                                    )
+                                  },
+                                },
+                              },
+                              [_c("a", [_vm._v(_vm._s(_vm.$t("edit")))])]
                             ),
                           ],
                           1
@@ -129395,7 +129585,7 @@ module.exports = JSON.parse('{"dashboard":"仪表盘","sales":"销售量","analy
 /******/ 		// This function allow to reference async chunks
 /******/ 		__webpack_require__.u = (chunkId) => {
 /******/ 			// return url for filenames based on template
-/******/ 			return "js/chunks/" + chunkId + "." + {"users-profile":"3bf7dd634c6285e7","users-account-setting":"12c00302bf2f1757","resources_js_src_views_organisation-profile_OrganisationProfile_vue":"704104157f003edd","resources_js_src_views_packages_CreatePackages_vue":"b77b84ffb2132651","resources_js_src_views_packages_ViewPackages_vue":"1a4a917d577f57a2","resources_js_src_views_qr_QRScanner_vue":"8c4b8ccbf8c0439e"}[chunkId] + ".js";
+/******/ 			return "js/chunks/" + chunkId + "." + {"users-profile":"3bf7dd634c6285e7","users-account-setting":"12c00302bf2f1757","blog-create":"53bd3799bda4dcc7","blog-edit":"86442b47aa225323","resources_js_src_views_organisation-profile_OrganisationProfile_vue":"704104157f003edd","resources_js_src_views_packages_CreatePackages_vue":"b77b84ffb2132651","resources_js_src_views_packages_ViewPackages_vue":"1a4a917d577f57a2","resources_js_src_views_qr_QRScanner_vue":"8c4b8ccbf8c0439e"}[chunkId] + ".js";
 /******/ 		};
 /******/ 	})();
 /******/ 	
