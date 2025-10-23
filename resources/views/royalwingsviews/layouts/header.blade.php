@@ -65,7 +65,24 @@
                                 <a href="/aboutus">About Us</a>
 
                                 <li class="submenu dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                        Wonder Of Sri Lanka <i class="fa fa-angle-down"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="/culture">Culture</a></li>
+                                        <li><a href="/nature">Nature</a></li>
+                                        <li><a href="/beach">Beach</a></li>
+                                        <li><a href="/historical">Historical</a></li>
+                                        <li><a href="/wildlife">Wild Life</a></li>
+                                    </ul>
+                                </li>
+                                
+
+                                <li class="submenu dropdown">
                                     <a href="/tourpackages" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tour Packages </i></a> 
+                                </li>
+                                <li class="submenu dropdown">
+                                    <a href="/blog" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"> Gallery</a>                                  
                                 </li>
                                 <li class="submenu dropdown">
                                     <a href="/contactus" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Contact Us </a>                                  

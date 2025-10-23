@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Oct 09, 2025 at 08:03 PM
+-- Generation Time: Oct 23, 2025 at 01:37 PM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -325,6 +325,29 @@ INSERT INTO `activity_logs` (`id`, `activity`, `created_at`, `updated_at`, `cust
 -- --------------------------------------------------------
 
 --
+-- Table structure for table `blogs`
+--
+
+CREATE TABLE `blogs` (
+  `id` bigint(20) UNSIGNED NOT NULL,
+  `images` longtext CHARACTER SET utf8mb4 COLLATE utf8mb4_bin DEFAULT NULL CHECK (json_valid(`images`)),
+  `created_at` timestamp NULL DEFAULT NULL,
+  `updated_at` timestamp NULL DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `blogs`
+--
+
+INSERT INTO `blogs` (`id`, `images`, `created_at`, `updated_at`) VALUES
+(6, '[]', '2025-10-21 22:56:05', '2025-10-23 06:06:16'),
+(9, '[]', '2025-10-22 02:26:43', '2025-10-22 02:26:43'),
+(10, '[\"ewuvnQpYzoQsuSiPfKzU.jpg\",\"5jIIB3cUMS1YwTo2aT8A.webp\"]', '2025-10-22 02:27:11', '2025-10-23 06:06:16'),
+(11, '[\"wTPJi2zxKKrV2EU9LLrv.webp\",\"IKPnh8PDMaNp4a7l1JIy.webp\"]', '2025-10-22 02:28:55', '2025-10-23 06:06:26');
+
+-- --------------------------------------------------------
+
+--
 -- Table structure for table `bookings`
 --
 
@@ -638,6 +661,12 @@ ALTER TABLE `activity_logs`
   ADD PRIMARY KEY (`id`);
 
 --
+-- Indexes for table `blogs`
+--
+ALTER TABLE `blogs`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- Indexes for table `bookings`
 --
 ALTER TABLE `bookings`
@@ -718,6 +747,12 @@ ALTER TABLE `users`
 --
 ALTER TABLE `activity_logs`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=280;
+
+--
+-- AUTO_INCREMENT for table `blogs`
+--
+ALTER TABLE `blogs`
+  MODIFY `id` bigint(20) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
 -- AUTO_INCREMENT for table `bookings`

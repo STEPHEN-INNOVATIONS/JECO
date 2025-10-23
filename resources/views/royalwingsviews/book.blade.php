@@ -65,13 +65,31 @@
                         <div class="navbar-collapse1 d-flex align-items-center" id="bs-example-navbar-collapse-1">
                             <ul class="nav navbar-nav" id="responsive-menu">
                                 <li class="dropdown submenu active">
-                                    <a href="/" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Home </i></a>
+                                    <a href="/" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false" style="color: #7cc726;">Home</a>
+
                                 </li>
 
                                 <a href="/aboutus">About Us</a>
 
                                 <li class="submenu dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                        Wonder Of Sri Lanka <i class="fa fa-angle-down"></i>
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="/culture">Culture</a></li>
+                                        <li><a href="/nature">Nature</a></li>
+                                        <li><a href="/beach">Beach</a></li>
+                                        <li><a href="/historical">Historical</a></li>
+                                        <li><a href="/wildlife">Wild Life</a></li>
+                                    </ul>
+                                </li>
+                                
+
+                                <li class="submenu dropdown">
                                     <a href="/tourpackages" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tour Packages </i></a> 
+                                </li>
+                                <li class="submenu dropdown">
+                                    <a href="/blog" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false"> Gallery</a>                                  
                                 </li>
                                 <li class="submenu dropdown">
                                     <a href="/contactus" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Contact Us </a>                                  
@@ -80,11 +98,11 @@
                                <!-- <li class="search-main"><a href="#search1" class="mt_search"><i class="fa fa-search"></i></a></li> -->
                             </ul>
                         </div><!-- /.navbar-collapse -->   
-                        <div class="register-login d-flex align-items-center">
-                            <a href="#" data-bs-toggle="modal" data-bs-target="#exampleModal" class="me-3">
+                        <div class="register-login d-flex align-items-center maincolor">
+                            <a  href="#" data-bs-toggle="modal" data-bs-target="#exampleModal" class="me-3">
                               <!--  <i class="icon-user"></i> Login/Register -->
                             </a>
-                            <a href="/booking" class="nir-btn white">Book Now</a>
+                            <a href="/booking" class="nir-btn white maincolor">Book Now</a>
                         </div> 
 
                         <div id="slicknav-mobile"></div>
@@ -383,25 +401,12 @@
                 </div>
                 <div class="col-lg-2 col-md-6 col-sm-12 mb-4">
                     <div class="footer-links">
-                        <h3 class="white">Quick link</h3>
-                        <ul>
-                            <li><a href="/aboutus">About Us</a></li>
-                           <!-- <li><a href="about-us.html">Delivery Information</a></li>-->
-                            <li><a href="/terms">Privacy Policy</a></li>
-                            <li><a href="/terms">Terms &amp; Conditions</a></li>
-                            <li><a href="/contactus">Customer Service</a></li>
-                            <li><a href="/terms">Return Policy</a></li>
-                        </ul>
+                       
                     </div>
                 </div>
                 <div class="col-lg-2 col-md-6 col-sm-12 mb-4">
                     <div class="footer-links">
-                        <h3 class="white">Categories</h3>
-                        <ul>
-                          <li><a href="/tourpackages">Travel</a></li>
-                          <li><a href="/tourpackages">Destinations</a></li>
-                          <li><a href="/aboutus">Business</a></li>
-                        </ul>
+                        
                     </div>
                 </div>
                <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
@@ -423,10 +428,9 @@
                     <ul class="">
                         <li class="me-2">We Support:</li>
                         <li class="me-2"><i class="fab fa-cc-mastercard fs-4"></i></li>
-                        <li class="me-2"><i class="fab fa-cc-paypal fs-4"></i></li>
-                        <li class="me-2"><i class="fab fa-cc-stripe fs-4"></i></li>
+                     
                         <li class="me-2"><i class="fab fa-cc-visa fs-4"></i></li>
-                        <li class="me-2"><i class="fab fa-cc-discover fs-4"></i></li>
+                      
                     </ul>
                 </div>
                 <div class="col-lg-4 footer-payment-nav mb-4">
