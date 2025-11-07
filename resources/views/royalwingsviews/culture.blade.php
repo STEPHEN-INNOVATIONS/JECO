@@ -38,7 +38,7 @@
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/c1.jpg') }}" 
                                      alt="Kandy Esala Perahera" 
-                                     style="width:45%; height:auto;">
+                                     style="width:80%; height:auto;">
                             
                                 <!-- Title under image with small spacing -->
                                 <h4 class="mt-3 mb-2">Kandy Esala Perahera</h4>
@@ -57,7 +57,7 @@
                                 <img src="{{ asset('royalwin/images/c2.jpg') }}" 
                                      alt="Embekke Devalaya
 " 
-                                     style="width:45%; height:auto;">
+style="width:80%; height:auto;">
                             
                                 <!-- Title under image with small spacing -->
                                 <h4 class="mt-3 mb-2">Embekke Devalaya
@@ -76,7 +76,7 @@
                             <img src="{{ asset('royalwin/images/c3.jpg') }}" 
                                  alt="Gadaladeniya Temple
 " 
-                                 style="width:45%; height:auto;">
+style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Gadaladeniya Temple
@@ -94,7 +94,7 @@
                             <img src="{{ asset('royalwin/images/c4.jpg') }}" 
                                  alt="Kandyan cultural dance
 " 
-                                 style="width:45%; height:auto;">
+style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Kandyan cultural dance
@@ -112,7 +112,7 @@
                             <img src="{{ asset('royalwin/images/c5.jpg') }}" 
                                  alt="Pottery and Clay Work – Molagoda & Meetiyagoda
 " 
-                                 style="width:45%; height:auto;">
+style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Pottery and Clay Work – Molagoda & Meetiyagoda
@@ -131,7 +131,7 @@
                                  alt="Lacquer Work (Laksha) 
 
 " 
-                                 style="width:45%; height:auto;">
+style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Lacquer Work (Laksha) 
@@ -152,7 +152,7 @@
                                  alt="Batik Industry 
 
 " 
-                                 style="width:45%; height:auto;">
+style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Batik Industry 
@@ -173,7 +173,7 @@
                                  alt="Handloom Weaving 
 
 " 
-                                 style="width:45%; height:auto;">
+style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Handloom Weaving 
@@ -192,7 +192,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c9.jpg') }}" 
                                  alt="Brass and Metal Craft " 
-                                 style="width:45%; height:auto;">                       
+                                 style="width:80%; height:auto;">                   
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Brass and Metal Craft 
                             </h4>
@@ -207,7 +207,7 @@
                             <img src="{{ asset('royalwin/images/c10.jpg') }}" 
                                  alt="Ridi Viharaya
  " 
-                                 style="width:45%; height:auto;">                       
+ style="width:80%; height:auto;">                     
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Ridi Viharaya
                             </h4>
@@ -221,7 +221,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c11.jpg') }}" 
                                  alt="Muthumariamman Kovil" 
-                                 style="width:45%; height:auto;">                       
+                                 style="width:80%; height:auto;">                       
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Muthumariamman Kovil
 
@@ -239,7 +239,7 @@
                             <img src="{{ asset('royalwin/images/c12.jpg') }}" 
                                  alt="Seetha Amman Temple
  " 
-                                 style="width:45%; height:auto;">                       
+ style="width:80%; height:auto;">                      
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Seetha Amman Temple
 
@@ -255,7 +255,7 @@
                             <img src="{{ asset('royalwin/images/c13.jpg') }}" 
                                  alt="Muthiyangana Raja Maha Viharaya
  " 
-                                 style="width:45%; height:auto;">                       
+ style="width:80%; height:auto;">                     
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Muthiyangana Raja Maha Viharaya
 
@@ -271,7 +271,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c14.jpg') }}" 
                                  alt="Dowa Rajamaha Viharaya
- "                               style="width:45%; height:auto;">                       
+ "                             style="width:80%; height:auto;">                     
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Dowa Rajamaha Viharaya
                             </h4>
@@ -285,7 +285,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c15.jpg') }}" 
                                  alt="Cane and Bamboo Craft
- "                               style="width:45%; height:auto;">                       
+ "                             style="width:80%; height:auto;">                    
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Cane and Bamboo Craft
 
@@ -301,7 +301,7 @@
                             <img src="{{ asset('royalwin/images/c16.jpg') }}" 
                                  alt="Weherahena Temple
 
- "                               style="width:45%; height:auto;">                       
+ "                              style="width:80%; height:auto;">                      
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Weherahena Temple
                             </h4>
@@ -318,7 +318,7 @@
                                  alt="Beeralu Lace Making
 
 
- "                               style="width:45%; height:auto;">                       
+ "                         style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Beeralu Lace Making
 
                             </h4>
@@ -332,7 +332,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c18.jpg') }}" 
                                  alt="Wood Carving 
- "                               style="width:45%; height:auto;">                       
+ "                             style="width:80%; height:auto;">                   
                             <h4 class="mt-3 mb-2">Wood Carving 
                             </h4>
                         </div>                      
@@ -347,7 +347,7 @@
                             <img src="{{ asset('royalwin/images/c19.jpg') }}" 
                                  alt="Mask Making 
 
- "                               style="width:45%; height:auto;">                       
+ "                           style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Mask Making 
 
                             </h4>
@@ -361,7 +361,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c20.jpg') }}" 
                                  alt="Poson Festival –All island (June)
- "                               style="width:45%; height:auto;">                       
+ "                              style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Poson Festival –All island (June)
 
                             </h4>
@@ -376,7 +376,7 @@
                             <img src="{{ asset('royalwin/images/c21.jpg') }}" 
                                  alt="Lahugala Kitulana Shrine Area
 
- "                               style="width:45%; height:auto;">                       
+ "                        style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Lahugala Kitulana Shrine Area
                             </h4>
                         </div>                      
@@ -390,7 +390,7 @@
                             <img src="{{ asset('royalwin/images/c22.jpg') }}" 
                                  alt="Kokkadichcholai Murugan Kovil
 
- "                               style="width:45%; height:auto;">                       
+ "                         style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Kokkadichcholai Murugan Kovil
                             </h4>
                         </div>                      
@@ -403,7 +403,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c23.jpg') }}" 
                                  alt="Nallur Kandaswamy Kovil
- "                               style="width:45%; height:auto;">                       
+ "                            style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Nallur Kandaswamy Kovil
 
                             </h4>
@@ -417,7 +417,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c24.jpg') }}" 
                                  alt="Jaffna Library (Cultural Landmark)
- "                               style="width:45%; height:auto;">                       
+ "                             style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Jaffna Library (Cultural Landmark)
                             </h4>
                         </div>                      
@@ -432,7 +432,7 @@
                             <img src="{{ asset('royalwin/images/c25.jpg') }}" 
                                  alt="Thai Pongal – Northern & Eastern Provinces (January)
 
- "                               style="width:45%; height:auto;">                       
+ "                            style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Thai Pongal – Northern & Eastern Provinces (January)
 
 
@@ -448,7 +448,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c26.jpg') }}" 
                                  alt="Deepavali (Diwali) – Islandwide (October–November)
- "                               style="width:45%; height:auto;">                       
+ "                              style="width:80%; height:auto;">                       
                             <h4 class="mt-3 mb-2">Deepavali (Diwali) – Islandwide (October–November)
                             </h4>
                         </div>                      
@@ -462,7 +462,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c27.jpg') }}" 
                                  alt="Munneswaram Kovil
- "                               style="width:45%; height:auto;">                       
+ "                              style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Munneswaram Kovil
                             </h4>
                         </div>                      
@@ -476,7 +476,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c28.jpg') }}" 
                                  alt="Thaniwella Devalaya Temple
- "                               style="width:45%; height:auto;">                       
+ "                          style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Thaniwella Devalaya Temple
                             </h4>
                         </div>                      
@@ -489,7 +489,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c29.jpg') }}" 
                                  alt="Red Mosque Colombo
- "                               style="width:45%; height:auto;">                       
+ "                            style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Red Mosque Colombo
                             </h4>
                         </div>                      
@@ -502,7 +502,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c30.jpg') }}" 
                                  alt="Christmas & New Year Celebrations – Islandwide 
- "                               style="width:45%; height:auto;">                       
+ "                            style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Christmas & New Year Celebrations – Islandwide 
                             </h4>
                         </div>                      
@@ -515,7 +515,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c31.jpg') }}" 
                                  alt="Coir and Coconut-based Products – Kurunegala, Gampaha & Puttalam
- "                               style="width:45%; height:auto;">                       
+ "                             style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Coir and Coconut-based Products – Kurunegala, Gampaha & Puttalam
                             </h4>
                         </div>                      
@@ -529,7 +529,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c32.jpg') }}" 
                                  alt="Sinhala and Tamil New Year 
- "                               style="width:45%; height:auto;">                       
+ "                           style="width:80%; height:auto;">                  
                             <h4 class="mt-3 mb-2">Sinhala and Tamil New Year 
                             </h4>
                         </div>                      
@@ -543,7 +543,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c33.jpg') }}" 
                                  alt="Vesak Festival – Islandwide (May)
- "                               style="width:45%; height:auto;">                       
+ "                            style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Vesak Festival – Islandwide (May)
                             </h4>
                         </div>                      
@@ -556,7 +556,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c34.jpg') }}" 
                                  alt="Kataragama Festival – Kataragama (July–August)
- "                               style="width:45%; height:auto;">                       
+ "                          style="width:80%; height:auto;">                    
                             <h4 class="mt-3 mb-2">Kataragama Festival – Kataragama (July–August)
                             </h4>
                         </div>                      

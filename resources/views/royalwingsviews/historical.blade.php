@@ -36,7 +36,7 @@
                            
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h1.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Lankaramaya Temple, Anuradhapuraya</h4>
                             </div>
                             <p class="mb-3">
@@ -45,7 +45,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h2.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Lord Buddha Statue, Aukana</h4>
                             </div>
                             <p class="mb-3">
@@ -54,7 +54,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h3.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Jetavanarama Monastery, Anuradhapuraya</h4>
                             </div>
                             <p class="mb-3">
@@ -63,7 +63,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h4.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Gal Potha, Anuradhapuraya</h4>
                             </div>
                             <p class="mb-3">
@@ -72,7 +72,7 @@
                             
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h5.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Abhayagiri Monastery, Anuradhapuraya</h4>
                             </div>
                             <p class="mb-3">
@@ -81,7 +81,7 @@
                             
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h6.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Lovamahapaya, Anuradhapuraya</h4>
                             </div>
                             <p class="mb-3">
@@ -91,7 +91,7 @@
                             
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h7.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Thuparamaya, Anuradhapuraya</h4>
                             </div>
                             <p class="mb-3">
@@ -99,7 +99,7 @@
                             </p>
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h8.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Ruwanwelisaya, Anuradhapuraya</h4>
                             </div>
                             <p class="mb-3">
@@ -108,7 +108,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h9.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Isurumuniya, Anuradhapura</h4>
                             </div>
                             <p class="mb-3">
@@ -117,7 +117,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h10.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Ritigala Monastery</h4>
                             </div>
                             <p class="mb-3">
@@ -126,7 +126,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h11.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Jaya Sri Maha Bodhi</h4>
                             </div>
                             <p class="mb-3">
@@ -135,7 +135,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h12.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Mihintale</h4>
                             </div>
                             <p class="mb-3">
@@ -144,7 +144,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h13.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Parakrama Samudraya, Polonnaruwa</h4>
                             </div>
                             <p class="mb-3">
@@ -153,7 +153,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h14.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Gal Viharaya, Polonnaruwa</h4>
                             </div>
                             <p class="mb-3">
@@ -162,7 +162,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h15.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Dimbulagala Rock Temple</h4>
                             </div>
                             <p class="mb-3">
@@ -171,7 +171,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h16.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Magul Maha Viharaya, Polonnaruwa</h4>
                             </div>
                             <p class="mb-3">
@@ -180,7 +180,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h17.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Vatadage, Polonnaruwa</h4>
                             </div>
                             <p class="mb-3">
@@ -189,7 +189,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h18.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Lankatilaka Viharaya</h4>
                             </div>
                             <p class="mb-3">
@@ -198,7 +198,7 @@
                             
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h19.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Temple of the Tooth, Kandy</h4>
                             </div>
                             <p class="mb-3">
@@ -207,7 +207,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h20.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Sigiriya</h4>
                             </div>
                             <p class="mb-3">
@@ -215,7 +215,7 @@
                             </p>
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h21.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Dambulla Cave Temple</h4>
                             </div>
                             <p class="mb-3">
@@ -224,7 +224,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h22.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Aluvihare Rock Temple, Matale</h4>
                             </div>
                             <p class="mb-3">
@@ -233,7 +233,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h23.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Galle Fort</h4>
                             </div>
                             <p class="mb-3">
@@ -242,7 +242,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h24.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Dutch Reformed Church, Galle</h4>
                             </div>
                             <p class="mb-3">
@@ -251,7 +251,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h25.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Mulkirigala Raja Maha Vihara</h4>
                             </div>
                             <p class="mb-3">
@@ -260,7 +260,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h26.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Tissamaharama Raja Maha Viharaya</h4>
                             </div>
                             <p class="mb-3">
@@ -269,7 +269,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h27.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Kataragama Temple</h4>
                             </div>
                             <p class="mb-3">
@@ -278,7 +278,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h28.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Independence Memorial Hall, Colombo</h4>
                             </div>
                             <p class="mb-3">
@@ -287,7 +287,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h29.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Kelaniya Raja Maha Viharaya</h4>
                             </div>
                             <p class="mb-3">
@@ -296,7 +296,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h30.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Trincomalee Fort (Fort Fredrick)</h4>
                             </div>
                             <p class="mb-3">
@@ -305,7 +305,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h31.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Koneswaram Temple, Trincomalee</h4>
                             </div>
                             <p class="mb-3">
@@ -314,7 +314,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h32.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Deegavapi Stupaya, Ampara</h4>
                             </div>
                             <p class="mb-3">
@@ -323,7 +323,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h33.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Jaffna Fort</h4>
                             </div>
                             <p class="mb-3">
@@ -332,7 +332,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h34.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Nagadeepa Purana Viharaya, Jaffna</h4>
                             </div>
                             <p class="mb-3">
@@ -341,7 +341,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h35.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Mannar Fort</h4>
                             </div>
                             <p class="mb-3">
@@ -350,7 +350,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h36.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Batathota Lena Cave Temple, Ratnapuraya</h4>
                             </div>
                             <p class="mb-3">
@@ -359,7 +359,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/h37.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Yapahuwa Rock Fortress</h4>
                             </div>
                             <p class="mb-3">

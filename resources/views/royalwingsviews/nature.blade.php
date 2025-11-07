@@ -37,7 +37,7 @@
                            
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/n1.jpg') }}"  
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                                 <h4 class="mt-3 mb-2">Kandy Lake (Bogambara Lake)                                </h4>
                             </div>
                             <p class="mb-3">
@@ -47,7 +47,7 @@
 
                             <div class="me-2 rounded overflow-hidden text-center">
                                 <img src="{{ asset('royalwin/images/n2.jpg') }}" 
-                                     style="width:45%; height:auto;">
+                                style="width:80%; height:auto;">
                             
                                 <!-- Title under image with small spacing -->
                                 <h4 class="mt-3 mb-2">Rangala Natural Pool
@@ -63,7 +63,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n3.jpg') }}" 
 
-                                 style="width:45%; height:auto;">
+                            style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Galaboda Waterfall
@@ -80,7 +80,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n4.jpg') }}" 
 
-                                 style="width:45%; height:auto;">
+                            style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2"> Hanthana Mountain Range 
@@ -95,8 +95,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n5.jpg') }}" 
-                                  
-                                 style="width:45%; height:auto;">
+                            style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Bible Rock (Bathalegala)
@@ -112,7 +111,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n6.jpg') }}" 
-                                 style="width:45%; height:auto;">   
+                            style="width:80%; height:auto;"> 
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Riverston 
                             </h4>
@@ -126,7 +125,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n7.jpg') }}"             
-                                 style="width:45%; height:auto;">
+                            style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Lakegala Rock (Central Province)
@@ -143,7 +142,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n8.jpg') }}" 
                 
-                                 style="width:45%; height:auto;">
+                            style="width:80%; height:auto;">
                         
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Dunhinda Falls
@@ -160,7 +159,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n9.jpg') }}" 
                              
-                                 style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                    
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Thangamale Sanctuary 
 
@@ -173,7 +172,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n10.jpg') }}" 
                             
-                                 style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                    
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Ella Rock
                             </h4>
@@ -186,7 +185,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n11.jpg') }}" 
                              
-                                 style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                  
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Ravana Falls
 
@@ -200,7 +199,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n12.jpg') }}" 
-                                 style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                     
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Namunukula Mountain 
 
@@ -214,7 +213,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n13.jpg') }}" 
-                                 style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                      
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Ohiya
 
@@ -229,7 +228,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n14.jpg') }}" 
                                  alt="Dowa Rajamaha Viharaya
- "                               style="width:45%; height:auto;">                       
+ "                           style="width:80%; height:auto;">                     
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2"> Lipton’s Seat
                             </h4>
@@ -242,7 +241,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n15.jpg') }}" 
                                
-                              style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                    
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2">Haputale Mountain Range
 
@@ -255,7 +254,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n16.jpg') }}" 
-                                     style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                     
                             <!-- Title under image with small spacing -->
                             <h4 class="mt-3 mb-2"> Bambarakanda Falls 
                             </h4>
@@ -271,7 +270,7 @@
                                  alt="Beeralu Lace Making
 
 
- "                               style="width:45%; height:auto;">                       
+ "                          style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Belihuloya
 
                             </h4>
@@ -283,7 +282,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n18.jpg') }}" 
-                            style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2"> Pidurutalagala 
                             </h4>
                         </div>                      
@@ -297,7 +296,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n19.jpg') }}" 
-                                 style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Gregory Lake
 
 
@@ -310,7 +309,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n20.jpg') }}" 
-                                                            style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Nuwara Eliya Tea Estates
 
 
@@ -323,8 +322,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n21.jpg') }}" 
-                              
-                               style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                    
                             <h4 class="mt-3 mb-2">Baker’s Falls
                             </h4>
                         </div>                      
@@ -335,7 +333,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n22.jpg') }}" 
-                              style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                       
                             <h4 class="mt-3 mb-2">Kirigalpotta
                             </h4>
                         </div>                      
@@ -347,7 +345,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n23.jpg') }}" 
                                  alt="Nallur Kandaswamy Kovil
- "                               style="width:45%; height:auto;">                       
+ "                              style="width:80%; height:auto;">                      
                             <h4 class="mt-3 mb-2">Batticaloa Lagoon
                             </h4>
                         </div>                      
@@ -359,7 +357,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n24.jpg') }}" 
                                  alt="Jaffna Library (Cultural Landmark)
- "                               style="width:45%; height:auto;">                       
+ "                        style="width:80%; height:auto;">                   
                             <h4 class="mt-3 mb-2">Diyaluma Falls
                             </h4>
                         </div>                      
@@ -373,7 +371,7 @@
                             <img src="{{ asset('royalwin/images/n25.jpg') }}" 
                                  alt="Thai Pongal – Northern & Eastern Provinces (January)
 
- "                               style="width:45%; height:auto;">                       
+ "                            style="width:80%; height:auto;">                    
                             <h4 class="mt-3 mb-2">Nilgala Forest
 
 
@@ -388,7 +386,7 @@
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/n26.jpg') }}" 
                                  alt="Deepavali (Diwali) – Islandwide (October–November)
- "                               style="width:45%; height:auto;">                       
+ "                              style="width:80%; height:auto;">                     
                             <h4 class="mt-3 mb-2">Aberdeen Falls
 
                             </h4>
@@ -401,7 +399,7 @@
 
                         <div class="me-2 rounded overflow-hidden text-center">
                             <img src="{{ asset('royalwin/images/c27.jpg') }}" 
-                              style="width:45%; height:auto;">                       
+                            style="width:80%; height:auto;">                    
                             <h4 class="mt-3 mb-2"> Meemure Village
                             </h4>
                         </div>                      

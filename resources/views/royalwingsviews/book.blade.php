@@ -245,13 +245,7 @@
                             </form>
 
                         </div>
-                        <div class="customer-information mb-4 d-flex align-items-center bg-grey rounded p-4">
-                            <i class="fa fa-grin-wink rounded fs-1 bg-theme white p-3 px-4"></i>
-                            <div class="customer-info ps-4">
-                                <h6 class="mb-1">Terms and Conditions:</h6>
-                              <a href="/terms">  <small>Terms</small> </a>
-                            </div>
-                        </div>
+                    
                         <div class="customer-information card-information">
                             <!--<h3 class="border-b pb-2 mb-2">How do you want to pay?</h3>-->
 
