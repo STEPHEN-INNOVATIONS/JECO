@@ -398,7 +398,7 @@
 
 
                         <div class="me-2 rounded overflow-hidden text-center">
-                            <img src="{{ asset('royalwin/images/c27.jpg') }}" 
+                            <img src="{{ asset('royalwin/images/n27.jpg') }}" 
                             style="width:80%; height:auto;">                    
                             <h4 class="mt-3 mb-2"> Meemure Village
                             </h4>

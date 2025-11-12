@@ -8,6 +8,8 @@ use App\Models\Package;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\File;
+use Illuminate\Support\Facades\Mail;
+use App\Mail\BookingCreatedMail;
 
 
 
@@ -44,17 +46,22 @@ class BookingController extends Controller
             'packages' => 'required|string|max:255'
         ]);
     
-        // Store booking
         $booking = Booking::create($validatedData);
     
         if ($booking) {
-            ActivityLog::createActivity(Auth::user()->id, 'New Booking Added');
-            return redirect('/')->with('success', 'Booking created successfully!');
-        } else {
-            return redirect()->back()->with('error', 'There was an error submitting your booking.');
+        
+            Mail::to('jecceylon@gmail.com')->send(new BookingCreatedMail($booking));
+        
+            
+            if (Auth::check()) {
+                ActivityLog::createActivity(Auth::id(), 'New Booking Added');
+            }
+        
+            return redirect('/')
+                ->with('success', 'Booking created successfully! Email sent.');
         }
         
-    } 
+    }
 
     
 }
